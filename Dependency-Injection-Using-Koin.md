@@ -1,4 +1,5 @@
 ## Dependency Injection Using Koin
+We use dependency injection to define the necessary classes so that they can be injected into the application. We start the Koin container at the start of the spplication.  
 ### Installation
 `implementation 'org.koin:koin-android:2.0.1'` <br />
 `testImplementation 'org.koin:koin-test:2.0.1'`
