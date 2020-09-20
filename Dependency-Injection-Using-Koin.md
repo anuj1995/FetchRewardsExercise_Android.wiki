@@ -56,6 +56,8 @@ fun getNetworkModule(): Module {
 ```
 
 ### Usage
+Start the koin Container in the onStart() of the application
+
 ```Kotlin
 class App : MultiDexApplication() {
     override fun onCreate() {
@@ -68,3 +70,19 @@ class App : MultiDexApplication() {
     }
 }
 ```
+
+Get the respective module with the help of an auxiliary function
+``` Kotlin
+/*auxiliary function that wraps Koin Component and gives out the desired instance*/
+inline fun <reified T> getDIInstance(): T {
+    return object : KoinComponent {
+        val value: T by inject()
+    }.value
+}
+```
+Use it within the code like this
+```Kotlin
+val hiringApi = getDIInstance<HiringApi>()
+```
+
+  
