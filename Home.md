@@ -3,7 +3,7 @@ Here we will cover the application architecture in detail with code snippets and
 
 
 ## Table of contents
-1. [Application architecture](#introduction)
+1. [Application architecture](https://github.com/anuj1995/FetchRewardsExercise_Android/wiki/Application-Architecture)
    1. [Dependency injection using Koin](#subparagraph1)
    2. [Data Repository]()
    3. [View models]()
